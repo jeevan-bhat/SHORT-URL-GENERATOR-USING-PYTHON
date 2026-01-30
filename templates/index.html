@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>URL Shortener</title>
+</head>
+<!-- <link rel="stylesheet" href="style.css"> -->
+ <style>
+
+body{
+    background-color: rgb(142, 42, 235);
+}
+h2{
+color: rgb(238, 231, 231);
+text-shadow: 2px 2px;
+font-weight: bolder;
+}
+input{
+height: 30px;
+text-align: center;
+padding: 5px;
+border-radius: 15px;
+border: none;
+text-shadow: 1px 1px;
+transition: ease-in 0.5s ;
+}
+input:hover{
+
+background-color: rgb(221, 221, 221);
+
+}
+
+button{
+    cursor: pointer;
+    height: 35px;
+    width: 100px;
+    border-radius: 10px;
+    font-weight: bold;
+}
+a{
+    text-decoration: none;
+}
+
+ </style>
+<body style="font-family: Arial; text-align: center; margin-top: 100px;">
+
+    <h2>URL Shortener</h2>
+
+    <form method="POST">
+        <input type="url" name="long_url" placeholder="Enter long URL" required style="width: 300px;">
+        <br><br>
+        <button type="submit">SHORTEN</button>
+    </form>
+    {% if short_url %}
+        <p><strong>Short URL:</strong></p>
+        <a href="{{ short_url }}" target="_blank" style="color: black;text-decoration: underline;" >{{ short_url }}</a>
+    {% endif %}
+
+
+    <footer>
+<P style="position: fixed;background-color: antiquewhite;width: 100vw;bottom: 0;">&copy;jeevanbhat,EMAIL:jeevanbhat33@gmail.com</P>
+    </footer>
+</body>
+</html>
